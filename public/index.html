@@ -78,6 +78,15 @@ h1{font-size:clamp(42px,6.3vw,76px)}
 .plano li::before{content:"";position:absolute;left:3px;top:15px;width:12px;height:6px;border:solid var(--coral);border-width:0 0 3px 3px;transform:rotate(-45deg)}
 .plano .btn{width:100%}.plano:not(.top) .btn{background:var(--mata);color:#fff}
 
+.lista{padding-bottom:0}
+.busca{margin:28px 0 10px;max-width:520px}.busca label{display:block;font-weight:700;margin-bottom:8px}
+#q{width:100%;min-height:54px;padding:0 18px;border:2px solid var(--mata);border-radius:14px;font:17px Figtree,sans-serif;color:var(--tinta);background:#fff}
+#achados{color:var(--fraco);margin-bottom:18px}
+#catalogo summary{display:flex;justify-content:space-between;gap:16px;font:800 23px Outfit,sans-serif}
+#catalogo summary span{color:var(--fraco);font:600 17px Figtree,sans-serif}
+#catalogo .cmd{margin:0 0 26px;gap:8px}
+#catalogo .cmd span{background:#e6f6ed;color:var(--mata);overflow-wrap:anywhere}
+
 .como{background:var(--coral);color:#2a0a02}
 .como ol{margin:40px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;counter-reset:p}
 .como li{counter-increment:p;border-top:3px solid #2a0a02;padding-top:16px}
@@ -112,14 +121,14 @@ dialog h3{font-size:26px}dialog p{margin:12px 0 22px;color:var(--fraco)}
 
 <header><div class="dentro">
   <a class="marca" href="#inicio"><svg aria-hidden="true"><use href="#robo"/></svg><span data-nome>Loja de Bots</span></a>
-  <nav aria-label="Seções"><a href="#faz">O que faz</a><a href="#como">Como funciona</a><a href="#duvidas">Dúvidas</a><a href="#planos">Planos</a></nav>
+  <nav aria-label="Seções"><a href="#faz">O que faz</a><a href="#comandos">Comandos</a><a href="#como">Como funciona</a><a href="#duvidas">Dúvidas</a><a href="#planos">Planos</a></nav>
 </div></header>
 
 <main>
 <section class="faixa topo" id="inicio"><div class="dentro">
   <div class="texto">
     <h1>Um bot que anima e protege o seu grupo</h1>
-    <p>Figurinhas, música, vídeos, jogos, inteligência artificial e controle de grupo. São 150 comandos dentro do WhatsApp.</p>
+    <p>Figurinhas, música, vídeos, jogos, inteligência artificial e controle de grupo. São mais de 250 comandos dentro do WhatsApp.</p>
     <div class="acoes"><a class="btn" href="#planos">Ver os planos</a><button class="btn claro" type="button" data-pedir="">Falar no WhatsApp</button></div>
   </div>
   <div class="fone"><div class="tela">
@@ -132,13 +141,20 @@ dialog h3{font-size:26px}dialog p{margin:12px 0 22px;color:var(--fraco)}
 <section class="faixa faz" id="faz"><div class="dentro">
   <h2>O que o bot faz no seu grupo</h2>
   <ul>
-    <li><h3>Figurinhas</h3><p>Transforma foto e vídeo em figurinha, inclusive figurinha com som.</p><div class="cmd"><span>!s</span><span>!figsom</span><span>!togif</span></div></li>
-    <li><h3>Música e vídeo</h3><p>Procura pelo nome ou baixa pelo link, e manda direto na conversa.</p><div class="cmd"><span>!play</span><span>!video</span><span>!tiktok</span></div></li>
-    <li><h3>Proteção do grupo</h3><p>Apaga link, segura flood e palavrão, dá advertência e recebe quem chega.</p><div class="cmd"><span>!antilink</span><span>!antiflood</span><span>!adv</span></div></li>
-    <li><h3>Inteligência artificial</h3><p>Responde perguntas, traduz, resume textos e cria imagens.</p><div class="cmd"><span>!ia</span><span>!imagine</span><span>!traduzir</span></div></li>
-    <li><h3>Jogos e moedas</h3><p>Forca, velha, quiz e ranking, com moedas para ganhar e apostar no jogo.</p><div class="cmd"><span>!forca</span><span>!quiz</span><span>!daily</span></div></li>
-    <li><h3>Efeitos de voz</h3><p>Voz grossa, de esquilo, de robô, com eco e outros efeitos em qualquer áudio.</p><div class="cmd"><span>!grave</span><span>!esquilo</span><span>!robo</span></div></li>
+    <li><h3>Figurinhas</h3><p>Transforma foto e vídeo em figurinha, inclusive com som, e ainda manda figurinhas aleatórias.</p><div class="cmd"><span>!sticker</span><span>!figaudio</span><span>!attp</span></div></li>
+    <li><h3>Música e vídeo</h3><p>Procura música pelo nome e baixa vídeo pelo link de várias redes.</p><div class="cmd"><span>!play</span><span>!tiktok</span><span>!instagram</span></div></li>
+    <li><h3>Proteção do grupo</h3><p>Barra link, spam, palavrão e número falso, e dá advertência em quem passa do limite.</p><div class="cmd"><span>!antilink</span><span>!antispam</span><span>!adv</span></div></li>
+    <li><h3>Economia Gold</h3><p>Os membros trabalham, mineram, pescam e apostam golds dentro do grupo. É só brincadeira, sem dinheiro de verdade.</p><div class="cmd"><span>!daily</span><span>!minerar_gold</span><span>!cassino</span></div></li>
+    <li><h3>Inteligência artificial e voz</h3><p>Responde perguntas, transcreve áudio e transforma texto em fala.</p><div class="cmd"><span>!ia</span><span>!transcrever</span><span>!gtts</span></div></li>
+    <li><h3>Grupo no horário</h3><p>Abre e fecha o grupo na hora marcada, programa avisos e cuida dos pedidos de entrada.</p><div class="cmd"><span>!abrirgp</span><span>!aviso</span><span>!autoaceitar</span></div></li>
   </ul>
+</div></section>
+
+<section class="faixa lista" id="comandos"><div class="dentro">
+  <h2>Todos os comandos</h2>
+  <div class="busca"><label for="q">Procurar comando</label><input id="q" type="search" placeholder="Ex.: figurinha, ban, tiktok" autocomplete="off"></div>
+  <p id="achados" role="status"></p>
+  <div id="catalogo"></div>
 </div></section>
 
 <section class="faixa" id="planos"><div class="dentro">
@@ -151,7 +167,7 @@ dialog h3{font-size:26px}dialog p{margin:12px 0 22px;color:var(--fraco)}
   <h2>Do pedido ao bot no grupo</h2>
   <ol>
     <li><h3>Escolha o plano</h3><p>Toque em pedir e a mensagem já vai pronta para o nosso WhatsApp.</p></li>
-    <li><h3>Conecte o número</h3><p>Leia o QR code ou digite o código de pareamento, igual ao WhatsApp Web.</p></li>
+    <li><h3>Conecte o número</h3><p>Leia o QR code com o celular do bot, igual ao WhatsApp Web.</p></li>
     <li><h3>Coloque no grupo</h3><p>Adicione o bot, deixe como administrador e mande <b>!menu</b>.</p></li>
   </ol>
 </div></section>
@@ -160,8 +176,8 @@ dialog h3{font-size:26px}dialog p{margin:12px 0 22px;color:var(--fraco)}
   <h2>Dúvidas comuns</h2>
   <div>
     <details open><summary>Preciso de um número só para o bot?</summary><p>É o recomendado. O bot usa uma conexão não oficial, e o WhatsApp pode limitar ou bloquear números automatizados. Por isso, não use o seu número pessoal.</p></details>
-    <details><summary>O bot precisa ser administrador?</summary><p>Só para cuidar do grupo, como apagar mensagens, remover pessoas e abrir ou fechar a conversa. Figurinhas, jogos e downloads funcionam sem isso.</p></details>
-    <details><summary>Todo mundo vê os comandos de administrador?</summary><p>Não. Cada pessoa vê o menu do seu cargo: membros, administradores e dono têm menus separados.</p></details>
+    <details><summary>O bot precisa ser administrador?</summary><p>Só para cuidar do grupo, como apagar mensagens, remover pessoas e abrir ou fechar a conversa. Figurinhas, jogos e downloads não dependem disso.</p></details>
+    <details><summary>Dá para deixar o bot com a minha cara?</summary><p>Dá. O nome do bot, a foto do menu e o símbolo usado antes dos comandos podem ser trocados. Nesta página usamos o ! como exemplo.</p></details>
     <details><summary>Meu celular precisa ficar ligado?</summary><p>Não. O bot roda em um servidor. Só abra o WhatsApp do número de vez em quando, porque aparelhos conectados caem se o celular principal ficar muito tempo sem uso.</p></details>
   </div>
 </div></section>
@@ -175,6 +191,7 @@ dialog h3{font-size:26px}dialog p{margin:12px 0 22px;color:var(--fraco)}
 <dialog id="aviso" aria-labelledby="avisoT"><h3 id="avisoT">Os pedidos abrem em breve</h3><p>O WhatsApp da loja ainda não foi publicado. Volte daqui a pouco para pedir o seu bot.</p><form method="dialog"><button class="btn">Entendi</button></form></dialog>
 
 <script src="/dados.js"></script>
+<script src="/comandos.js"></script>
 <script>
 {
 const L = window.LOJA || { nome: 'Loja de Bots', whatsapp: '', planos: [] };
@@ -194,6 +211,27 @@ for (const p of L.planos) {
   lista.append(c);
 }
 
+// catálogo de comandos com busca
+const semAcento = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const APELIDO = { Figurinhas: 'figurinha sticker', 'Administração': 'adm admin grupo proteção', 'Música e vídeo': 'baixar download youtube musica video', 'Economia Gold': 'moeda dinheiro aposta', 'Voz, vídeo e fotos': 'efeito audio imagem', 'Jogos e brincadeiras': 'jogo' };
+const cat = document.getElementById('catalogo'), achados = document.getElementById('achados');
+const mostrar = () => {
+  const q = semAcento(document.getElementById('q').value.trim().replace(/^!/, ''));
+  cat.replaceChildren(); let n = 0;
+  (window.COMANDOS || []).forEach((g, k) => {
+    const grupoTodo = q.length > 2 && semAcento(g.nome + ' ' + (APELIDO[g.nome] || '')).includes(q);
+    const itens = g.itens.filter(x => !q || grupoTodo || semAcento(x.c).includes(q));
+    if (!itens.length) return;
+    n += itens.length;
+    const d = el('details'); d.open = q ? true : k === 0;
+    const s = el('summary', '', g.nome); s.append(el('span', '', itens.length));
+    const c = el('div', 'cmd'); itens.forEach(x => c.append(el('span', '', '!' + x.c)));
+    d.append(s, c); cat.append(d);
+  });
+  achados.textContent = n ? (q ? n + (n === 1 ? ' comando encontrado' : ' comandos encontrados') : n + ' comandos. Toque numa categoria para abrir.') : 'Nenhum comando com esse nome. Tente outra palavra.';
+};
+document.getElementById('q').addEventListener('input', mostrar); mostrar();
+
 // pedidos pelo WhatsApp
 document.addEventListener('click', ev => {
   const b = ev.target.closest('[data-pedir]');
@@ -209,11 +247,11 @@ const conversa = document.getElementById('conversa');
 const figurinha = () => { const s = el('div', 'fig'); s.innerHTML = '<svg viewBox="0 0 132 132" role="img" aria-label="Figurinha de um gato de óculos"><path d="M26 58 30 18l26 17h22l26-17 4 40c8 40-14 62-41 62S17 98 26 58Z" fill="#f6a13a" stroke="#fff" stroke-width="7" stroke-linejoin="round"/><path d="M25 57h84l-5 19c-2 8-25 8-28 0l-4-11h-9l-4 11c-3 8-27 8-29 0Z" fill="#12211d"/><path d="m36 63 13 0-8 10Z" fill="#fff" opacity=".7"/><path d="M60 88h14l-7 7Z" fill="#8a3b12"/><path d="M67 95c0 9-13 9-15 2m15-2c0 9 13 9 15 2" fill="none" stroke="#8a3b12" stroke-width="3.500" stroke-linecap="round"/></svg>'; return s; };
 const audio = () => { const m = el('div', 'msg bot voz'); m.setAttribute('aria-label', 'Áudio com voz de esquilo'); const o = el('span', 'ondas'); [9,16,24,14,28,20,10,22,30,17,12,25,19,8,21,27,13,18,9,15].forEach(h => { const i = el('i'); i.style.height = h + 'px'; o.append(i); }); m.append(el('span', 'play'), o); return m; };
 const DEMO = [
-  ['!s', figurinha],
+  ['!sticker', figurinha],
   ['!esquilo', audio],
-  ['!ia', () => el('div', 'msg bot', 'Bora! Uma ideia para sábado: cada um leva um prato e o !sorteio escolhe quem lava a louça.'), '!ia ideia de rolê barato'],
+  ['!ia', () => el('div', 'msg bot', 'Bora! Uma ideia para sábado: cada um leva um prato e quem chegar por último lava a louça.'), '!ia ideia de rolê barato'],
   ['!quiz', () => el('div', 'msg bot', 'Quiz: qual é o maior planeta do Sistema Solar?\n\nA) Terra\nB) Júpiter\nC) Saturno')],
-  ['!antilink', () => el('div', 'msg bot', 'Antilink ligado. Links de outros grupos serão apagados.'), '!antilink on'],
+  ['!daily', () => el('div', 'msg bot', 'Bônus diário recebido: +120G\nVolte amanhã para manter a sequência.')],
 ];
 const rodar = ([cmd, resposta, fala]) => { conversa.append(el('div', 'msg eu', fala || cmd), resposta()); conversa.scrollTop = conversa.scrollHeight; };
 const teclas = document.getElementById('teclas');

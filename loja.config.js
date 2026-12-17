@@ -13,7 +13,7 @@ export default {
       para: 'Para o grupo dos amigos',
       preco: '',
       periodo: 'por mês',
-      itens: ['Figurinhas de foto e vídeo', 'Música e vídeo por link ou nome', 'Jogos, brincadeiras e moedas', 'Menu organizado'],
+      itens: ['Figurinhas de foto e vídeo', 'Música e vídeo por link ou nome', 'Jogos e brincadeiras', 'Economia Gold com ranking'],
     },
     {
       nome: 'Completo',
@@ -21,14 +21,14 @@ export default {
       preco: '',
       periodo: 'por mês',
       destaque: true,
-      itens: ['Tudo do Básico', 'Antilink, antiflood e antipalavrão', 'Boas-vindas e advertências', 'Figurinha com som e efeitos de voz', 'Inteligência artificial no chat'],
+      itens: ['Tudo do Básico', 'Antilink, antispam e antipalavrão', 'Boas-vindas e advertências', 'Grupo abre e fecha no horário', 'Inteligência artificial no chat'],
     },
     {
       nome: 'Personalizado',
       para: 'Para ter um bot com a sua cara',
       preco: '',
       periodo: 'por mês',
-      itens: ['Tudo do Completo', 'Nome e foto do seu jeito', 'Imagem própria no menu', 'Comandos feitos a pedido'],
+      itens: ['Tudo do Completo', 'Nome do bot do seu jeito', 'Foto própria no menu', 'Símbolo dos comandos à sua escolha'],
     },
   ],
 };
